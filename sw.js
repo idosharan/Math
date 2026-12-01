@@ -1,4 +1,4 @@
-const VERSION = 'noamtv-v1';
+const VERSION = 'noamtv-v2';
 const ASSETS = [
   './',
   'index.html',
